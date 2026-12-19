@@ -3,11 +3,11 @@ revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'",
-    "python_full_version < '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'",
     "python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60' and extra != 'group-20-django-query-counter-django61'",
+    "python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' and extra != 'group-20-django-query-counter-django61'",
+    "python_full_version < '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'",
     "python_full_version < '3.12' and extra != 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60' and extra != 'group-20-django-query-counter-django61'",
     "extra == 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' and extra != 'group-20-django-query-counter-django61'",
-    "python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' and extra != 'group-20-django-query-counter-django61'",
     "python_full_version < '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' and extra != 'group-20-django-query-counter-django61'",
 ]
 conflicts = [[
@@ -65,7 +65,7 @@ resolution-markers = [
 dependencies = [
     { name = "asgiref", marker = "python_full_version < '3.12' or extra == 'group-20-django-query-counter-django52' or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
     { name = "sqlparse", marker = "python_full_version < '3.12' or extra == 'group-20-django-query-counter-django52' or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
-    { name = "tzdata", marker = "(python_full_version < '3.12' and sys_platform == 'win32') or (sys_platform == 'win32' and extra == 'group-20-django-query-counter-django52') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
+    { name = "tzdata", marker = "python_full_version < '3.12' and sys_platform == 'win32' or sys_platform == 'win32' and extra == 'group-20-django-query-counter-django52' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/85/fe/79e692b430c7721bf4b812c328bfe687e73e3f28f56611a6a18a97e887cc/django-5.2.18.tar.gz", hash = "sha256:461c5dd06d2ea16bd5ca37d3f46e4def1d6b0fe7588c6f4e2119517bb0af8b2d", size = 10910238, upload-time = "2026-10-06T13:01:09.371Z" }
 wheels = [
@@ -80,9 +80,9 @@ resolution-markers = [
     "python_full_version >= '3.12'",
 ]
 dependencies = [
-    { name = "asgiref", marker = "(python_full_version >= '3.12' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
-    { name = "sqlparse", marker = "(python_full_version >= '3.12' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
-    { name = "tzdata", marker = "(python_full_version >= '3.12' and sys_platform == 'win32' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
+    { name = "asgiref", marker = "python_full_version >= '3.12' and extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
+    { name = "sqlparse", marker = "python_full_version >= '3.12' and extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
+    { name = "tzdata", marker = "python_full_version >= '3.12' and sys_platform == 'win32' and extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/13/1f/e4c69ec67bedee10428875a44b8b4554d0448a264b50298bfa63d2162708/django-6.0.9.tar.gz", hash = "sha256:8ce037c971f421cfb47d38c097ca233a8f6dd42d9e9501a37e02dd7d08c5cb3f", size = 10955325, upload-time = "2026-10-06T12:57:57.479Z" }
 wheels = [
@@ -97,9 +97,9 @@ resolution-markers = [
     "python_full_version >= '3.12'",
 ]
 dependencies = [
-    { name = "asgiref", marker = "(python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
-    { name = "sqlparse", marker = "(python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
-    { name = "tzdata", marker = "(python_full_version >= '3.12' and sys_platform == 'win32' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
+    { name = "asgiref", marker = "python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
+    { name = "sqlparse", marker = "python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
+    { name = "tzdata", marker = "python_full_version >= '3.12' and sys_platform == 'win32' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/89/24/20d187a22ac821288b53c53b8f696019dcb0c7b4f973f052ade19392c74d/django-6.1.2.tar.gz", hash = "sha256:a1e92451ccb8b514e91bbb3b6d186d20b4030558f116b5d9de6535455ff210b7", size = 11251425, upload-time = "2026-10-06T12:53:29.622Z" }
 wheels = [
@@ -117,8 +117,8 @@ dependencies = [
 [package.dev-dependencies]
 dev = [
     { name = "django", version = "5.2.18", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-20-django-query-counter-django52' or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
-    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
-    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
+    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
+    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
     { name = "pytest" },
     { name = "pytest-django" },
     { name = "ruff" },
@@ -136,8 +136,8 @@ django61 = [
 ]
 test = [
     { name = "django", version = "5.2.18", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-20-django-query-counter-django52' or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
-    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
-    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
+    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
+    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra != 'group-20-django-query-counter-django52' and extra != 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django52' and (extra == 'group-20-django-query-counter-django60' or extra == 'group-20-django-query-counter-django61') or extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61'" },
     { name = "pytest" },
     { name = "pytest-django" },
     { name = "tabulate" },
@@ -167,11 +167,11 @@ test = [
 
 [[package]]
 name = "filelock"
-version = "4.2.6"
+version = "4.3.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/35/6c/730b340182f1fd74d4ef8d3f35431ce84f8f97b1a1f2afd145174b7bb047/filelock-4.2.6.tar.gz", hash = "sha256:ee7af8ede36dcaf12e1016d9f7c3a63ecd5497d46f85dab21b8c779b8f944e97", size = 661339, upload-time = "2026-10-31T15:10:16.889Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6c/bf/a895b0b8e83d0a64d134f658e393e83998abfc22bbb8b58181ce55268706/filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1", size = 742199, upload-time = "2026-11-22T02:15:03.187Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b7/8d/3f849fcb79359259737bc2d8ddcaee6149ffb773239a260c9ff20179736f/filelock-4.2.6-py3-none-any.whl", hash = "sha256:fd7d4fca497bf3e3d0945a13261f8e684f2aef12ce7cf76aef26e13bf7388b88", size = 164378, upload-time = "2026-10-31T15:10:15.322Z" },
+    { url = "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979", size = 244553, upload-time = "2026-11-22T02:15:01.667Z" },
 ]
 
 [[package]]
@@ -236,7 +236,7 @@ name = "pytest"
 version = "9.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
@@ -337,7 +337,7 @@ dependencies = [
     { name = "pyproject-api" },
     { name = "python-discovery" },
     { name = "tomli-w" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django60') or (extra == 'group-20-django-query-counter-django52' and extra == 'group-20-django-query-counter-django61') or (extra == 'group-20-django-query-counter-django60' and extra == 'group-20-django-query-counter-django61')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "virtualenv" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/33/d4/58a31918cbae4aea4a3c0f320fe94e616f0c0ca53c0d2fc87b578a8e1dc7/tox-4.67.5.tar.gz", hash = "sha256:f1872e30d89c8d18cbdf3b93c4c7dc04d4f3928c0af413e9ae5b71ba3f1c438d", size = 416551, upload-time = "2026-10-31T04:31:01.987Z" }
